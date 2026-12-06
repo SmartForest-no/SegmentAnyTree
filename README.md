@@ -1,6 +1,6 @@
 > [!IMPORTANT]
 > **A newer version is available: [SegmentAnyTreeV2](https://github.com/SmartForest-no/SegmentAnyTreeV2).**
-> It brings [improved accuracy / new features / easier install — 1 line on what's better].
+> It brings [improved accuracy / new features / easier install].
 > This repository is kept for reproducibility of the original paper and will receive no new features.
 >
 >  
